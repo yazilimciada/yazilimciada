@@ -1,16 +1,26 @@
-## Hi there 👋
+<h1 align="center">Hi, I'm Ada 👋</h1>
 
-<!--
-**yazilimciada/yazilimciada** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+IT graduate focused on web development and backend technologies.
+Currently building projects with ASP.NET and C# to strengthen my software development skills.
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Technologies
+- HTML5, CSS3, JavaScript
+- C#
+- ASP.NET
+- Python
+
+---
+
+## 🎯 About Me
+I enjoy developing web applications and continuously improving my backend knowledge.
+My goal is to become a strong backend developer and build scalable web applications.
+
+---
+
+## 📫 Contact
+💼 LinkedIn: https://www.linkedin.com/in/ada-sar%C4%B1b%C4%B1y%C4%B1k-99296825b/  
+📧 Email: adagoncu931@gmail.com
